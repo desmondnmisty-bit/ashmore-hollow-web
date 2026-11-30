@@ -2,6 +2,10 @@
 
 Play: https://desmondnmisty-bit.github.io/ashmore-hollow-web/
 
+Phone build: https://desmondnmisty-bit.github.io/ashmore-hollow-web/mobile/
+
+The `/mobile/` folder is a separate phone-friendly export of the same game (game 09d30b5, `ah_mobile` feature tag, built by `tools/web_mobile/build_mobile.sh`): about 49 MB to download instead of 193 MB (Compatibility renderer, no threads, 128 px world textures, 256 px buildings, simplified meshes, no normal/roughness maps, 32 kbps mono music, 3D render scale 0.8, no shadows/MSAA/glow, touch controls on by default). Turn the phone sideways for the best view.
+
 This is a Godot 4.7.2 web export (Compatibility renderer, no threads). The first load is about 193 MB (155.5 MB game data + 37.7 MB engine). Use a desktop browser (Chrome, Edge, or Firefox). Click inside the game once to turn on sound.
 
 The game `.pck` is split into parts under GitHub's 100 MB file limit and joined in the page loader. Source lives in the private `ashmore-hollow-godot` repository.
