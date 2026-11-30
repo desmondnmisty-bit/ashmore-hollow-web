@@ -2,9 +2,11 @@
 
 Play: https://desmondnmisty-bit.github.io/ashmore-hollow-web/
 
-This is a Godot 4.7.2 web export (Compatibility renderer, no threads). The first load is about 165 MB (126.7 MB game data + 37.7 MB engine). Use a desktop browser (Chrome, Edge, or Firefox). Click inside the game once to turn on sound.
+This is a Godot 4.7.2 web export (Compatibility renderer, no threads). The first load is about 193 MB (155.5 MB game data + 37.7 MB engine). Use a desktop browser (Chrome, Edge, or Firefox). Click inside the game once to turn on sound.
 
 The game `.pck` is split into parts under GitHub's 100 MB file limit and joined in the page loader. Source lives in the private `ashmore-hollow-godot` repository.
+
+Build 1139 (game 07c84f2) places the 15 Meshy image-to-3D buildings in town and the species villages (shops around the fountain, houses in their matching villages, chapel and stilt house behind the locked skeleton gates) and hangs the blacksmith cutaway, glowing rune cottage, and bull-skull stone house card dressings.
 
 Build 1138 (game 41fbe8a) ships full Grid Placement 6.3.3, Dialogue Manager 4.2.0 with packaged villager conversations, real rigged NPC models (no capsule stand-ins), and dirt approach roads that meet the village gate without the ground blinking underneath.
 
